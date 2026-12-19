@@ -706,3 +706,38 @@ body:has(#curtain) main>section{transition:transform 1.6s cubic-bezier(.2,.8,.2,
 .rxn .side img.lg{margin:-40px 0}
 @media(max-width:600px){.rxn .side img.lg{margin:0}}
 @media(max-width:600px){.rxn .sa:has(img.lg){grid-area:sa}.rxn .sb:has(img.lg){grid-area:sb}}
+
+/* ===== Mobile fixes ===== */
+.menu-btn{display:none}
+@media(max-width:860px){
+  .nav .wrap{flex-wrap:wrap;min-height:56px;padding-block:6px}
+  .menu-btn{display:inline-flex;align-items:center;gap:8px;margin-left:auto;background:none;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font:600 14px var(--sans);color:var(--ink);cursor:pointer}
+  .menu-btn i{display:block;width:16px;height:2px;background:currentColor;position:relative}
+  .menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor}
+  .menu-btn i::before{top:-5px}.menu-btn i::after{top:5px}
+  .nav nav[aria-label="Main"]{display:none;width:100%}
+  .nav.open nav[aria-label="Main"]{display:block}
+  .nav ul{margin:0;width:100%;padding:6px 0 10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;overflow:visible}
+  .nav ul a{padding:10px 14px;font-size:15px}
+}
+@media(max-width:760px){
+  /* home: rock -> useful chemicals, stacked */
+  .feat{grid-template-columns:1fr;justify-items:center;gap:6px}
+  .f-in{justify-self:center}.f-in svg{width:140px}
+  .f-ar{width:200px}.f-ar .arr{transform:rotate(90deg);width:70px;margin:26px 0}
+  .f-out{width:100%;max-width:420px}
+  /* never let header art push the page sideways */
+  .phead{overflow:hidden}
+  html,body{overflow-x:clip}
+  /* about: logos stay on one row with the arrow */
+  .rxn:has(img.lg){grid-template-columns:auto minmax(90px,1fr) auto;grid-template-areas:". up ." ". bl ." "sa ar sb" ". dn .";column-gap:12px}
+  .rxn:has(img.lg) .sa,.rxn:has(img.lg) .sb{grid-row:3;align-self:center}
+  .rxn:has(img.lg) .sa{grid-column:1}.rxn:has(img.lg) .sb{grid-column:3}
+  .rxn .side img.lg{height:46px;margin:-16px 0}.rxn img.mitl{height:30px}
+  /* research: the Dry Process scheme scrolls sideways instead of shrinking */
+  .anim-toc{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .anim-toc .tocsvg{min-width:760px}
+  .anim-toc::after{content:"Swipe to see the whole scheme →";display:block;position:sticky;left:0;padding:8px 14px;font-size:13px;color:var(--dim)}
+  /* hero photo a touch smaller so the intro text gets room */
+  .hme{width:104px}
+}

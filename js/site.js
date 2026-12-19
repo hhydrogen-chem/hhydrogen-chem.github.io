@@ -224,3 +224,15 @@ document.querySelectorAll('.anim-toc').forEach(el => {
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { el.classList.add('go'); io.disconnect(); } }), { threshold: 0.35 });
   io.observe(el);
 });
+
+/* Mobile menu button */
+(() => {
+  const bar = document.querySelector('.nav .wrap'), nav = document.querySelector('.nav');
+  if (!bar || !nav) return;
+  const b = document.createElement('button');
+  b.className = 'menu-btn'; b.type = 'button'; b.setAttribute('aria-expanded', 'false');
+  b.innerHTML = '<i></i><span>Menu</span>';
+  const main = bar.querySelector('nav[aria-label="Main"]');
+  bar.insertBefore(b, main);
+  b.addEventListener('click', () => { const o = nav.classList.toggle('open'); b.setAttribute('aria-expanded', String(o)); });
+})();
