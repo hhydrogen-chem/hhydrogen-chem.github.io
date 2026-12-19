@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#8a1626"/><stop offset=".6" stop-color="#3a0a12"/><stop offset="1" stop-color="#0d0204"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".5" stop-color="#f5c451"/><stop offset="1" stop-color="#b8862a"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <g fill="#f5c451" opacity=".18">
+    <polygon points="300,380 260,0 340,0"/><polygon points="300,380 600,120 600,220"/><polygon points="300,380 0,120 0,220"/><polygon points="300,380 560,700 470,760"/><polygon points="300,380 40,700 130,760"/>
+  </g>
+  <g fill="url(#gold)">
+    <ellipse cx="160" cy="520" rx="34" ry="13" transform="rotate(-70 160 520)"/>
+    <ellipse cx="146" cy="460" rx="34" ry="13" transform="rotate(-85 146 460)"/>
+    <ellipse cx="150" cy="398" rx="34" ry="13" transform="rotate(-100 150 398)"/>
+    <ellipse cx="170" cy="340" rx="34" ry="13" transform="rotate(-118 170 340)"/>
+    <ellipse cx="204" cy="290" rx="34" ry="13" transform="rotate(-135 204 290)"/>
+    <ellipse cx="190" cy="568" rx="34" ry="13" transform="rotate(-45 190 568)"/>
+    <ellipse cx="440" cy="520" rx="34" ry="13" transform="rotate(70 440 520)"/>
+    <ellipse cx="454" cy="460" rx="34" ry="13" transform="rotate(85 454 460)"/>
+    <ellipse cx="450" cy="398" rx="34" ry="13" transform="rotate(100 450 398)"/>
+    <ellipse cx="430" cy="340" rx="34" ry="13" transform="rotate(118 430 340)"/>
+    <ellipse cx="396" cy="290" rx="34" ry="13" transform="rotate(135 396 290)"/>
+    <ellipse cx="410" cy="568" rx="34" ry="13" transform="rotate(45 410 568)"/>
+    <path d="M232 598 Q300 640 368 598" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <polygon points="300,330 318,384 374,384 329,417 346,472 300,439 254,472 271,417 226,384 282,384" fill="url(#gold)"/>
+  <text x="300" y="540" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="5" fill="#fff0b8">WINNER</text>
+  <rect x="0" y="760" width="600" height="140" fill="#0d0204"/>
+  <text x="300" y="860" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="6" fill="#d4b7ae">AWARDS</text>
+</svg>

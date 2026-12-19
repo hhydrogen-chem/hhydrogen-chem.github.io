@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a0d17"/><stop offset="1" stop-color="#0d0204"/></linearGradient>
+    <linearGradient id="can" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e7ea"/><stop offset=".5" stop-color="#9aa4ae"/><stop offset="1" stop-color="#5c656d"/></linearGradient>
+    <linearGradient id="beam" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4d6" stop-opacity=".45"/><stop offset="1" stop-color="#fff4d6" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <polygon points="600,0 600,120 120,820 0,820 0,700" fill="url(#beam)"/>
+  <g font-family="Georgia,serif" text-anchor="middle">
+    <g transform="translate(300 690)">
+      <ellipse rx="210" ry="46" cy="40" fill="#2b2f33"/><rect x="-210" y="0" width="420" height="40" fill="url(#can)"/><ellipse rx="210" ry="46" fill="#cfd5da"/>
+      <rect x="-80" y="-14" width="160" height="28" rx="3" fill="#f6efe1"/><text y="7" font-size="17" fill="#2a080d">J. AM. CHEM. SOC.</text>
+    </g>
+    <g transform="translate(290 590) rotate(-4)">
+      <ellipse rx="190" ry="42" cy="36" fill="#2b2f33"/><rect x="-190" y="0" width="380" height="36" fill="url(#can)"/><ellipse rx="190" ry="42" fill="#d8dde1"/>
+      <rect x="-82" y="-14" width="164" height="28" rx="3" fill="#f6efe1"/><text y="7" font-size="17" fill="#2a080d">ACS CENT. SCI.</text>
+    </g>
+    <g transform="translate(312 496) rotate(5)">
+      <ellipse rx="170" ry="38" cy="34" fill="#2b2f33"/><rect x="-170" y="0" width="340" height="34" fill="url(#can)"/><ellipse rx="170" ry="38" fill="#e1e5e8"/>
+      <rect x="-80" y="-14" width="160" height="28" rx="3" fill="#f6efe1"/><text y="7" font-size="17" fill="#2a080d">CHEM. COMMUN.</text>
+    </g>
+    <g transform="translate(296 410) rotate(-3)">
+      <ellipse rx="150" ry="34" cy="30" fill="#2b2f33"/><rect x="-150" y="0" width="300" height="30" fill="url(#can)"/><ellipse rx="150" ry="34" fill="#eaedef"/>
+      <rect x="-76" y="-14" width="152" height="28" rx="3" fill="#f6efe1"/><text y="7" font-size="17" fill="#2a080d">CHEMPLUSCHEM</text>
+    </g>
+  </g>
+  <!-- loose film ribbon -->
+  <path d="M120 360 C60 250 210 190 170 100 C150 60 220 30 260 60" fill="none" stroke="#1a1a1a" stroke-width="34"/>
+  <path d="M120 360 C60 250 210 190 170 100 C150 60 220 30 260 60" fill="none" stroke="#f5c451" stroke-width="4" stroke-dasharray="8 14" opacity=".8"/>
+  <rect x="0" y="760" width="600" height="140" fill="#0d0204"/>
+  <text x="300" y="860" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="6" fill="#d4b7ae">PUBLICATIONS</text>
+</svg>

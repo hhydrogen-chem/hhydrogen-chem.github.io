@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14233a"/><stop offset=".55" stop-color="#3a0a12"/><stop offset="1" stop-color="#0d0204"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".45" r=".5"><stop offset="0" stop-color="#f5c451" stop-opacity=".45"/><stop offset="1" stop-color="#f5c451" stop-opacity="0"/></radialGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfd6dd"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#9aa4ae"/></linearGradient>
+    <radialGradient id="ball" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9c0c7"/></radialGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b89b7a"/><stop offset="1" stop-color="#5e4a37"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".7"><circle cx="80" cy="90" r="1.6"/><circle cx="170" cy="40" r="1.2"/><circle cx="460" cy="70" r="1.8"/><circle cx="530" cy="160" r="1.2"/><circle cx="110" cy="210" r="1.1"/><circle cx="380" cy="30" r="1.3"/></g>
+  <circle cx="300" cy="360" r="250" fill="url(#glow)"/>
+  <!-- motion arcs -->
+  <g fill="none" stroke="#f5c451" stroke-width="6" stroke-linecap="round" opacity=".85">
+    <path d="M140 250 A200 200 0 0 1 300 170"/><path d="M460 470 A200 200 0 0 1 300 550"/>
+  </g>
+  <!-- milling jar, tilted -->
+  <g transform="rotate(-18 300 360)">
+    <rect x="200" y="230" width="200" height="260" rx="34" fill="url(#jar)" stroke="#6b7680" stroke-width="4"/>
+    <rect x="190" y="216" width="220" height="34" rx="10" fill="#7d1220"/>
+    <g fill="url(#ball)" stroke="#8a939c" stroke-width="2">
+      <circle cx="255" cy="420" r="26"/><circle cx="318" cy="438" r="24"/><circle cx="360" cy="398" r="22"/><circle cx="292" cy="378" r="20"/><circle cx="240" cy="358" r="18"/>
+    </g>
+    <g fill="#d9c2a0"><circle cx="330" cy="352" r="6"/><circle cx="352" cy="344" r="4"/><circle cx="270" cy="320" r="5"/><circle cx="300" cy="460" r="5"/></g>
+  </g>
+  <!-- rock and sprout -->
+  <path d="M120 760 L170 690 L250 672 L320 700 L350 760 Z" fill="url(#rock)"/>
+  <path d="M190 700 L220 690 M260 690 L290 705" stroke="#3e3024" stroke-width="3"/>
+  <path d="M440 760 C440 720 440 700 438 670" stroke="#5fae5a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M438 690 C410 670 395 650 400 630 C425 638 440 660 438 690Z" fill="#6fc266"/>
+  <path d="M439 676 C465 650 488 646 500 652 C492 676 466 684 439 676Z" fill="#5aad53"/>
+  <rect x="0" y="760" width="600" height="140" fill="#0d0204"/>
+  <path d="M0 760 H600" stroke="#f5c451" stroke-opacity=".35" stroke-width="2"/>
+  <text x="300" y="860" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="6" fill="#d4b7ae">RESEARCH</text>
+</svg>

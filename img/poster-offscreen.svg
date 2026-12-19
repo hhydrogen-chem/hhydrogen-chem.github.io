@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1030"/><stop offset=".6" stop-color="#3a0a12"/><stop offset="1" stop-color="#0d0204"/></linearGradient>
+    <radialGradient id="pop" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#fffbe9"/><stop offset="1" stop-color="#f2d58a"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9fd4ff" stop-opacity=".35"/><stop offset="1" stop-color="#9fd4ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <!-- screen glow from offscreen -->
+  <ellipse cx="300" cy="120" rx="320" ry="160" fill="url(#glow)"/>
+  <!-- popcorn bucket -->
+  <g>
+    <g fill="url(#pop)" stroke="#e3bf62" stroke-width="2">
+      <circle cx="210" cy="330" r="34"/><circle cx="262" cy="300" r="38"/><circle cx="320" cy="296" r="36"/><circle cx="376" cy="318" r="34"/><circle cx="404" cy="356" r="30"/><circle cx="190" cy="372" r="28"/>
+      <circle cx="240" cy="352" r="30"/><circle cx="300" cy="340" r="34"/><circle cx="356" cy="356" r="30"/><circle cx="290" cy="262" r="26"/><circle cx="346" cy="268" r="22"/><circle cx="234" cy="268" r="20"/>
+    </g>
+    <path d="M170 380 L430 380 L396 720 L204 720 Z" fill="#f6efe1"/>
+    <g fill="#c8102e">
+      <path d="M195 380 L230 380 L236 720 L214 720 Z"/><path d="M265 380 L300 380 L300 720 L272 720 Z"/><path d="M335 380 L370 380 L360 720 L328 720 Z"/><path d="M405 380 L430 380 L396 720 L388 720 Z"/>
+    </g>
+    <rect x="228" y="480" width="144" height="80" rx="40" fill="#f5c451"/>
+    <text x="300" y="530" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#2a080d">556</text>
+  </g>
+  <!-- 3D glasses -->
+  <g transform="translate(300 768) rotate(-6)">
+    <path d="M-170 -20 H170 V20 Q170 44 146 44 H30 Q0 44 0 20 Q0 44 -30 44 H-146 Q-170 44 -170 20 Z" fill="#f6efe1"/>
+    <rect x="-152" y="-8" width="128" height="40" rx="10" fill="#e23b4b" opacity=".9"/>
+    <rect x="24" y="-8" width="128" height="40" rx="10" fill="#3bb6e2" opacity=".9"/>
+  </g>
+  <rect x="0" y="820" width="600" height="80" fill="#0d0204"/>
+  <text x="300" y="868" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="6" fill="#d4b7ae">FILMS</text>
+</svg>
